@@ -24,18 +24,9 @@ const Hero = () => {
 
           <p className="mt-6 max-w-xl text-lg md:text-xl text-gray-200/90 leading-relaxed animate-fade-in delay-200">
             🚀 Businessman • Developer • AI Enthusiast  
-            I love creating <span className="text-pink-400 font-semibold">colourful</span> &  
-            <span className="text-cyan-300 font-semibold"> modern</span> experiences for the web ✨
+            I love creating <span className="text-pink-500 font-semibold">colourful</span> &  
+            <span className="text-cyan-500 font-semibold"> modern</span> experiences for the web ✨
           </p>
-
-          <div className="mt-10 flex flex-wrap justify-center md:justify-start gap-6 animate-fade-in delay-500">
-            <button className="px-8 py-4 text-lg bg-linear-to-r from-pink-500 via-purple-600 to-blue-500 text-white font-bold rounded-2xl shadow-[0_0_25px_rgba(255,0,255,0.6)] hover:scale-110 transition">
-              🚀 Explore My Work
-            </button>
-            <button className="px-8 py-4 text-lg bg-white/10 backdrop-blur-lg border border-white/30 text-white font-semibold rounded-2xl shadow-md hover:scale-105 transition">
-              📩 Contact Me
-            </button>
-          </div>
         </div>
 
         {/* Right Side - Picture */}
@@ -43,7 +34,7 @@ const Hero = () => {
           <div className="relative">
             <div className="absolute inset-0 w-full h-full rounded-full bg-linear-to-r from-pink-500 via-yellow-400 to-cyan-400 blur-3xl opacity-70 animate-pulse"></div>
             <Image
-              src="/usman.jpeg"
+              src="/1.jpg"
               alt="Usman Yousaf"
               width={420}
               height={420}
